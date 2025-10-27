@@ -1,0 +1,11 @@
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Domain\bin\Debug\net8.0\StoreManagement.Domain.deps.json
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Domain\bin\Debug\net8.0\StoreManagement.Domain.dll
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Domain\bin\Debug\net8.0\StoreManagement.Domain.pdb
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Domain\obj\Debug\net8.0\StoreManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Domain\obj\Debug\net8.0\StoreManagement.Domain.AssemblyInfoInputs.cache
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Domain\obj\Debug\net8.0\StoreManagement.Domain.AssemblyInfo.cs
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Domain\obj\Debug\net8.0\StoreManagement.Domain.csproj.CoreCompileInputs.cache
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Domain\obj\Debug\net8.0\StoreManagement.Domain.dll
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Domain\obj\Debug\net8.0\refint\StoreManagement.Domain.dll
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Domain\obj\Debug\net8.0\StoreManagement.Domain.pdb
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Domain\obj\Debug\net8.0\ref\StoreManagement.Domain.dll

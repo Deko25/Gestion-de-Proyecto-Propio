@@ -1,0 +1,15 @@
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Infrastructure\obj\Debug\net8.0\StoreManagement.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Infrastructure\obj\Debug\net8.0\StoreManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Infrastructure\obj\Debug\net8.0\StoreManagement.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Infrastructure\obj\Debug\net8.0\StoreManagement.Infrastructure.AssemblyInfo.cs
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Infrastructure\obj\Debug\net8.0\StoreManagement.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Infrastructure\bin\Debug\net8.0\StoreManagement.Infrastructure.deps.json
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Infrastructure\bin\Debug\net8.0\StoreManagement.Infrastructure.dll
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Infrastructure\bin\Debug\net8.0\StoreManagement.Infrastructure.pdb
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Infrastructure\bin\Debug\net8.0\StoreManagement.Domain.dll
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Infrastructure\bin\Debug\net8.0\StoreManagement.Domain.pdb
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Infrastructure\obj\Debug\net8.0\StoreMan.78655C4E.Up2Date
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Infrastructure\obj\Debug\net8.0\StoreManagement.Infrastructure.dll
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Infrastructure\obj\Debug\net8.0\refint\StoreManagement.Infrastructure.dll
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Infrastructure\obj\Debug\net8.0\StoreManagement.Infrastructure.pdb
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Infrastructure\obj\Debug\net8.0\ref\StoreManagement.Infrastructure.dll

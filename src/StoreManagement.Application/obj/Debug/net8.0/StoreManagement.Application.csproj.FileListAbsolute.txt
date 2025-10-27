@@ -1,0 +1,15 @@
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Application\obj\Debug\net8.0\StoreManagement.Application.csproj.AssemblyReference.cache
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Application\obj\Debug\net8.0\StoreManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Application\obj\Debug\net8.0\StoreManagement.Application.AssemblyInfoInputs.cache
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Application\obj\Debug\net8.0\StoreManagement.Application.AssemblyInfo.cs
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Application\obj\Debug\net8.0\StoreManagement.Application.csproj.CoreCompileInputs.cache
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Application\bin\Debug\net8.0\StoreManagement.Application.deps.json
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Application\bin\Debug\net8.0\StoreManagement.Application.dll
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Application\bin\Debug\net8.0\StoreManagement.Application.pdb
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Application\bin\Debug\net8.0\StoreManagement.Domain.dll
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Application\bin\Debug\net8.0\StoreManagement.Domain.pdb
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Application\obj\Debug\net8.0\StoreMan.B164B278.Up2Date
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Application\obj\Debug\net8.0\StoreManagement.Application.dll
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Application\obj\Debug\net8.0\refint\StoreManagement.Application.dll
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Application\obj\Debug\net8.0\StoreManagement.Application.pdb
+C:\Users\kabe_\StoreManagement\src\StoreManagement.Application\obj\Debug\net8.0\ref\StoreManagement.Application.dll

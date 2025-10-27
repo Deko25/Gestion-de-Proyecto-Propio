@@ -1,0 +1,16 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Threading.Tasks;
+using StoreManagement.Domain.Entities;
+
+namespace StoreManagement.Application.Interfaces
+{
+    public interface IOrderService
+    {
+        Task<IEnumerable<Order>> GetAllAsync();
+        Task<Order?> GetByIdAsync(Guid id);
+        Task CreateAsync(Order order);
+        Task UpdateAsync(Order order);
+        Task DeleteAsync(Guid id);
+    }
+}
